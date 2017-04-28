@@ -40,6 +40,7 @@ Go to the project home at https://github.com/InseadDataAnalytics/INSEADAnalytics
    ![image](https://cloud.githubusercontent.com/assets/1918344/21047978/7b37d444-be15-11e6-8c2a-02b4b61ced90.png)
 
 <br>
+
 ## Commit your first R script
 
 We'll be working in Rstudio from now on.
