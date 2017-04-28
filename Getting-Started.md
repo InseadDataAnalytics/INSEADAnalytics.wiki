@@ -15,6 +15,7 @@ Go with the default options, in every step below, unless otherwise stated. **Not
    https://github.com/join
 
 <br>
+
 ## Set up your own copy of the course
 
 This is a two-step process. You have to "fork" (clone) the course on Github, and then create a local copy of your forked project.
