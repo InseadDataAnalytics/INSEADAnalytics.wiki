@@ -41,7 +41,9 @@ Go to the project home at https://github.com/InseadDataAnalytics/INSEADAnalytics
 
 <br>
 
-## Commit your first R script
+## Commit your first R script (Optional)
+
+Committing and pushing your work on Github is optional for the course. Do get into the habit though - it's cool and ensures replicability and shareability.
 
 We'll be working in Rstudio from now on.
 
