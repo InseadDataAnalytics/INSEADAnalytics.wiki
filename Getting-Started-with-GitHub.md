@@ -20,9 +20,9 @@ Go with the default options, in every step below, unless otherwise stated. **Not
 
 This is a two-step process. You have to "fork" (clone) the course on GitHub, and then create a local copy of your forked project.
 
-### Fork the course on Github
+### Fork the course on GitHub
 
-Go to the project home at https://github.com/InseadDataAnalytics/INSEADAnalytics and click "Fork" at the top left corner. Note the url of your forked project at this point, it should be in the form of `https://github.com/<username>/INSEADAnalytics`.<br><br>
+Go to the project home at https://github.com/InseadDataAnalytics/INSEADAnalytics and click "Fork" at the top right corner. Note the url of your forked project at this point, it should be in the form of `https://github.com/<username>/INSEADAnalytics`.<br><br>
 ![image](https://cloud.githubusercontent.com/assets/1918344/21057275/aa40a546-be41-11e6-90d0-c2da000081af.png)
 
 ### Create a local copy in RStudio
