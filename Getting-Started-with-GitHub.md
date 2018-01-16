@@ -2,14 +2,14 @@
 
 Go with the default options, in every step below, unless otherwise stated. **Note**: although R and Git are required for proper operation of RStudio, we won't be using them individually.
 
-1. Download and install R. For Windows, select "install R for the first time" when presented with additional options.<br>
+1. Download and install R, if you haven't. For Windows, select "install R for the first time" when presented with additional options.<br>
    https://cloud.r-project.org/
 
-2. Download and install Git.<br>
-   https://git-scm.com/downloads
-
-3. Download and install RStudio.<br>
+2. Download and install RStudio, if you haven't.<br>
    https://www.rstudio.com/products/rstudio/download/
+
+3. Download and install Git.<br>
+   https://git-scm.com/downloads
 
 4. Create an account on GitHub. You can skip this step if you already have such an account.<br>
    https://github.com/join
