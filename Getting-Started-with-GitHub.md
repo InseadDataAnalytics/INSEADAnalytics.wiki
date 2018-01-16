@@ -11,14 +11,14 @@ Go with the default options, in every step below, unless otherwise stated. **Not
 3. Download and install RStudio.<br>
    https://www.rstudio.com/products/rstudio/download/
 
-4. Create an account on Github. You can skip this step if you already have such an account.<br>
+4. Create an account on GitHub. You can skip this step if you already have such an account.<br>
    https://github.com/join
 
 <br>
 
 ## Set up your own copy of the course
 
-This is a two-step process. You have to "fork" (clone) the course on Github, and then create a local copy of your forked project.
+This is a two-step process. You have to "fork" (clone) the course on GitHub, and then create a local copy of your forked project.
 
 ### Fork the course on Github
 
